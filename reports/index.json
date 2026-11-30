@@ -1,6 +1,11 @@
 {
-  "generated_at": "2026-11-29T13:32:19.931312Z",
+  "generated_at": "2026-11-30T02:35:43.430693Z",
   "reports": [
+    {
+      "path": "reports/theo/2026-11-29-2042.md",
+      "folder": "theo",
+      "file": "2026-11-29-2042.md"
+    },
     {
       "path": "reports/theo/2026-11-28-2033.md",
       "folder": "theo",
@@ -67,6 +72,11 @@
       "file": "2026-11-24-0640.md"
     },
     {
+      "path": "reports/johnson/2026-11-29-1915.md",
+      "folder": "johnson",
+      "file": "2026-11-29-1915.md"
+    },
+    {
       "path": "reports/johnson/2026-11-28-1910.md",
       "folder": "johnson",
       "file": "2026-11-28-1910.md"
@@ -110,6 +120,11 @@
       "path": "reports/johnson/2026-11-20-1858.md",
       "folder": "johnson",
       "file": "2026-11-20-1858.md"
+    },
+    {
+      "path": "reports/john/2026-11-29-1902.md",
+      "folder": "john",
+      "file": "2026-11-29-1902.md"
     },
     {
       "path": "reports/john/2026-11-29-0659.md",
@@ -177,6 +192,11 @@
       "file": "2026-11-23-0659.md"
     },
     {
+      "path": "reports/ivo/2026-11-29-1954.md",
+      "folder": "ivo",
+      "file": "2026-11-29-1954.md"
+    },
+    {
       "path": "reports/ivo/2026-11-28-1945.md",
       "folder": "ivo",
       "file": "2026-11-28-1945.md"
@@ -220,6 +240,11 @@
       "path": "reports/ivo/2026-11-21-0937.md",
       "folder": "ivo",
       "file": "2026-11-21-0937.md"
+    },
+    {
+      "path": "reports/elena/2026-11-29-2005.md",
+      "folder": "elena",
+      "file": "2026-11-29-2005.md"
     },
     {
       "path": "reports/elena/2026-11-26-1057.md",
