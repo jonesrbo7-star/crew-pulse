@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:37:05.096911Z",
+  "generated_at": "2026-12-03T13:36:22.722954Z",
   "reports": [
     {
       "path": "reports/theo/2026-12-02-2040.md",
@@ -65,6 +65,11 @@
       "path": "reports/theo/2026-11-21-0937.md",
       "folder": "theo",
       "file": "2026-11-21-0937.md"
+    },
+    {
+      "path": "reports/marcus/2026-12-03-0755.md",
+      "folder": "marcus",
+      "file": "2026-12-03-0755.md"
     },
     {
       "path": "reports/marcus/2026-12-01-0759.md",
@@ -155,6 +160,11 @@
       "path": "reports/johnson/2026-11-20-1858.md",
       "folder": "johnson",
       "file": "2026-11-20-1858.md"
+    },
+    {
+      "path": "reports/john/2026-12-03-0657.md",
+      "folder": "john",
+      "file": "2026-12-03-0657.md"
     },
     {
       "path": "reports/john/2026-12-02-1857.md",
