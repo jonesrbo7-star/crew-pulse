@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:33:16.822953Z",
+  "generated_at": "2026-12-14T13:35:33.035972Z",
   "reports": [
     {
       "path": "reports/theo/2026-12-13-1951.md",
@@ -295,6 +295,11 @@
       "path": "reports/johnson/2026-11-20-1858.md",
       "folder": "johnson",
       "file": "2026-11-20-1858.md"
+    },
+    {
+      "path": "reports/john/2026-12-14-0700.md",
+      "folder": "john",
+      "file": "2026-12-14-0700.md"
     },
     {
       "path": "reports/john/2026-12-13-1900.md",
